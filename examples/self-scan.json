@@ -1,0 +1,61 @@
+﻿{
+  "root": "D:\\agent-playbook",
+  "name": "agent-playbook",
+  "languages": [
+    "TypeScript",
+    "JavaScript"
+  ],
+  "packageManagers": [
+    "npm"
+  ],
+  "frameworks": [],
+  "importantFiles": [
+    ".github\\workflows\\ci.yml",
+    ".gitignore",
+    "bin\\agent-playbook.js",
+    "CONTRIBUTING.md",
+    "examples\\self-scan.json",
+    "examples\\typescript-cli.AGENTS.md",
+    "LICENSE",
+    "package-lock.json",
+    "package.json",
+    "README.md",
+    "src\\checks\\readme-commands.ts",
+    "src\\cli.test.ts",
+    "src\\cli.ts",
+    "src\\generators\\agents-md.ts",
+    "src\\scanners\\repo.ts",
+    "src\\types.ts",
+    "tsconfig.json"
+  ],
+  "directories": [
+    ".github",
+    ".github\\workflows",
+    "bin",
+    "examples",
+    "src",
+    "src\\checks",
+    "src\\generators",
+    "src\\scanners"
+  ],
+  "commands": {
+    "install": [
+      "npm install"
+    ],
+    "dev": [
+      "npm run dev",
+      "npm run start"
+    ],
+    "build": [
+      "npm run build"
+    ],
+    "test": [
+      "npm run test"
+    ],
+    "lint": [],
+    "format": []
+  },
+  "risks": [
+    "No obvious lint command found; code style may drift during agent contributions."
+  ]
+}

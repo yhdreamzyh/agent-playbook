@@ -1,0 +1,43 @@
+﻿{
+  "name": "agent-playbook",
+  "version": "0.1.0",
+  "description": "Make any repository AI-agent ready in 60 seconds.",
+  "type": "module",
+  "bin": {
+    "agent-playbook": "./bin/agent-playbook.js"
+  },
+  "files": [
+    "dist",
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/cli.ts",
+    "start": "node dist/cli.js",
+    "test": "node --test dist/**/*.test.js",
+    "check": "npm run build && npm test"
+  },
+  "keywords": [
+    "agents",
+    "ai-agents",
+    "AGENTS.md",
+    "claude-code",
+    "codex",
+    "cursor",
+    "developer-tools",
+    "cli",
+    "open-source"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
